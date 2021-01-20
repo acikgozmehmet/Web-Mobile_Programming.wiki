@@ -31,6 +31,8 @@ Lesson Overview:
 
 ### 5. Write about your repository in README.MD file
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/Readme.png)
+
 ### 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 
 
