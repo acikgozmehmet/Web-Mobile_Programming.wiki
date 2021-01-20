@@ -10,6 +10,8 @@ Lesson Overview:
 
 ### 1. Show that you have WebStorm installed on your machine
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/WebStormInstallation.PNG)
+
 ![WebStorm installation](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/WebStorm.png)
 
 
