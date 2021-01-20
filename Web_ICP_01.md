@@ -39,7 +39,7 @@ Lesson Overview:
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/wiki.png)
 
-### 7. Fork any existing repository (Ex: https://github.com/angular/angular)
+### 7. Fork any existing repository 
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/fork_pict.png)
 
