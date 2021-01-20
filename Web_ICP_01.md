@@ -12,8 +12,6 @@ Lesson Overview:
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/WebStormInstallation.PNG)
 
-![WebStorm installation](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/WebStorm.png)
-
 
 ### 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
 
@@ -27,6 +25,8 @@ Lesson Overview:
 
 ### 4. Create an HTML document named "index.html" and place it in the source folder
 
+![WebStorm installation](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/WebStorm.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/indexInSourceFolder.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/local_github.png)
@@ -39,7 +39,6 @@ Lesson Overview:
 
 
 ### 7. Fork any existing repository (Ex: https://github.com/angular/angular)
-
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/fork_pict.png)
 
