@@ -37,6 +37,7 @@ Lesson Overview:
 
 ### 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_01/Documentation/wiki.png)
 
 ### 7. Fork any existing repository (Ex: https://github.com/angular/angular)
 
