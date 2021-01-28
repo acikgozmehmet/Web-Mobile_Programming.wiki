@@ -2,11 +2,21 @@ Name: Mehmet Acikgoz
 
 Student Id: 01
 
-## In Class Programming (ICP): Web_ICP2 -  Introduction, HTML and CSS
 
 Lesson Overview:
 *  Introduction to HTML and CSS and discussion on HTML and CSS.
-*  Creating HTML pages and using css 
+*  Creating HTML pages with css 
+
+
+### HTML 
+Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It can be assisted by technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.
+
+### Cascading Style Sheets (CSS)
+Cascading Style Sheets (CSS) is a style sheet language used for describing the presentation of a document written in a markup language such as HTML. CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.
+
+CSS is designed to enable the separation of presentation and content, including layout, colors, and fonts. This separation can improve content accessibility, provide more flexibility and control in the specification of presentation characteristics, enable multiple web pages to share formatting by specifying the relevant CSS in a separate .css file which reduces complexity and repetition in the structural content as well as enabling the .css file to be cached to improve the page load speed between the pages that share the file and its formatting.
+
+## In Class Programming (ICP): Web_ICP2 -  Introduction, HTML and CSS
 
 ### HTML Task
 1. Create an HTML document named "index.html".
