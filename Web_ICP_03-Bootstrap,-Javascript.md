@@ -1,6 +1,6 @@
-Name: Mehmet Acikgoz
+Name: **Mehmet Acikgoz**
 
-Student Id: 01
+Student Id: **01**
 
 **Lesson Overview:**
 
