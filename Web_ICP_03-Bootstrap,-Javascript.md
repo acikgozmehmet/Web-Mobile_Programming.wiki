@@ -99,7 +99,35 @@ Find below the user interface for the game. It is responsive too when screen siz
 [Please click on the this link to check out the source code ](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Web/ICP_03/SourceCode/RWD%20Task)
 
 
-The following image shows the usage of container-fluid class. We see that, the first div uses only 2 columns out of 12( as available to the bootstrap row) and in that an image of specific size is displayed. The next 10 columns( filled in by auto-layout filling), two headings, name and description is printed below each other. We see that both the image and title are on the same row next to each other, which is a bootstrap functionality. Also, the font family lato has been used for the text.
+The following image shows the usage of container-fluid class. The first div uses only 2 columns in which an image of specific size is displayed and name and description is printed respectively. We see that both the image and title are on the same row next to each other, which is a bootstrap functionality. Also, the font family Rambla has been used for the text.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_1_WS.png)
+
+Then we have one row which contains the body image.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_2_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_3_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_4_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_5_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_1.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_2.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_3.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_4.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_5.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_6.png)
+
+
+
+
 
 
 
