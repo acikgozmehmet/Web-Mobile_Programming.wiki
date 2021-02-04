@@ -41,11 +41,18 @@ There are two ways to start using Bootstrap on your own web site.
 #### Logic:
 
 There are 3 choices for the user to select. As the user clicks a button, an event listener from the script is called. There is a result division which holds a message at start and then updates it according to the game results between computer and user.
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_1_WS.png)
+
 
 
 
 Please see below the javascript main function which calculates the game results.
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_3_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_4_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_5_WS.png)
 
 The random choice generator  generates a number between 0 and 3 which is the computer's choice in the game. The numbers are representing the  choices like rock, paper, and scissors. According to the result it prints out the winner in the screen.
 
@@ -53,21 +60,15 @@ The random choice generator  generates a number between 0 and 3 which is the com
 
 Please find below the extra styling options in addition to the bootstrap code in the html.
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_2_WS.png)
 
 #### User Interface
 
 Find below the user interface for the game. It is responsive too when screen size changes. 
 
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_1_WS.png)
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_2_WS.png)
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_3_WS.png)
-
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_4_WS.png)
-
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_5_WS.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_6_WS.png)
 
