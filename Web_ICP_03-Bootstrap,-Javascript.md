@@ -59,4 +59,31 @@ Please find below the extra styling options in addition to the bootstrap code in
 Find below the user interface for the game. It is responsive too when screen size changes. 
 
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_1_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_2_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_3_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_4_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_5_WS.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_6_WS.png)
+
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_1.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_2.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_3.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_4.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_5.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_6.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_7.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_8.png)
