@@ -120,9 +120,17 @@ Here we have the style.css which is used for extra styling in the web page. Defa
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_5_WS.png)
 
+Find below the images for the user interface which is responsive when the screen size changes.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_1.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_2.png)
+
+When we click on any of the link at the bottom of the page, we have a new tabs pops out as seen in the picture below.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_6.png)
+
+The responsive pages ...
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_3.png)
 
@@ -130,7 +138,7 @@ Here we have the style.css which is used for extra styling in the web page. Defa
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_5.png)
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_6.png)
+
 
 
 
