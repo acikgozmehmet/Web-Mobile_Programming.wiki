@@ -32,7 +32,8 @@ There are two ways to start using Bootstrap on your own web site.
 ### 1. Rock-Paper-Scissors Game: 
  Information about the game https://en.wikipedia.org/wiki/Rock–paper–scissors
 
-[Please click on the this link to check out the source code ](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Web/ICP_03/SourceCode/RWD%20Task)
+[Please click on the this link to check out the source code ](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Web/ICP_03/SourceCode/Game)
+
 
 * Find below images showing the html code for the web page of the game. 
 * The stylesheet style.css has been applied and referenced in the html document.
@@ -83,3 +84,22 @@ Find below the user interface for the game. It is responsive too when screen siz
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_7.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_8.png)
+
+## ICP Challenge 2 : RWD Task
+
+* Create a page that looks like the below mockup
+* Download the starter code(source code)
+* Follow the TODO instructions in the 'input.html' file
+* Make the page responsive and check its responsiveness as the screen size increases or decreases
+* The font in the mockup looks different from what we have in the code now
+* Find the closest possible font to the one in the mockup and replace the existing font with it (Hint: Visit https://fonts.google.com/ and look for "Play," "Rambla," "Lato," "Orbitron." One of them might be the font we need!)
+* Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text content in the mockup
+* They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.
+
+[Please click on the this link to check out the source code ](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Web/ICP_03/SourceCode/RWD%20Task)
+
+
+The following image shows the usage of container-fluid class. We see that, the first div uses only 2 columns out of 12( as available to the bootstrap row) and in that an image of specific size is displayed. The next 10 columns( filled in by auto-layout filling), two headings, name and description is printed below each other. We see that both the image and title are on the same row next to each other, which is a bootstrap functionality. Also, the font family lato has been used for the text.
+
+
+
