@@ -27,5 +27,23 @@ There are two ways to start using Bootstrap on your own web site.
 * JavaScript was invented by Brendan Eich in 1995 and became an ECMA standard in 1997.
 * ECMAScript (ES) is the official name of the language.
 
+## ICP Challenge 1 : Rock Paper Scissors
+
+1. Rock-Paper-Scissors Game: 
+ Information about the game https://en.wikipedia.org/wiki/Rock–paper–scissors
+
+[Please click on the this link to check out the source code ](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Web/ICP_03/SourceCode/RWD%20Task)
+
+
+
+a. Build the game of rock paper scissors using JavaScript
+
+
+
+b. A basic UI will be necessary
+
+c. Hint: You can use a random number generator and conditional statements to build the application (by comparing the numbers)
+
+d. Example UI:
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_1.png)
