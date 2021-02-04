@@ -29,21 +29,34 @@ There are two ways to start using Bootstrap on your own web site.
 
 ## ICP Challenge 1 : Rock Paper Scissors
 
-1. Rock-Paper-Scissors Game: 
+### 1. Rock-Paper-Scissors Game: 
  Information about the game https://en.wikipedia.org/wiki/Rock–paper–scissors
 
 [Please click on the this link to check out the source code ](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Web/ICP_03/SourceCode/RWD%20Task)
 
+* Find below images showing the html code for the web page of the game. 
+* The stylesheet style.css has been applied and referenced in the html document.
+* The scipt game.js has been loaded at the end of the html.
+
+#### Logic:
+
+There are 3 choices for the user to select. As the user clicks a button, an event listener from the script is called. There is a result division which holds a message at start and then updates it according to the game results between computer and user.
 
 
-a. Build the game of rock paper scissors using JavaScript
+
+Please see below the javascript main function which calculates the game results.
 
 
+The random choice generator  generates a number between 0 and 3 which is the computer's choice in the game. The numbers are representing the  choices like rock, paper, and scissors. According to the result it prints out the winner in the screen.
 
-b. A basic UI will be necessary
+#### Styling:
 
-c. Hint: You can use a random number generator and conditional statements to build the application (by comparing the numbers)
+Please find below the extra styling options in addition to the bootstrap code in the html.
 
-d. Example UI:
+
+#### User Interface
+
+Find below the user interface for the game. It is responsive too when screen size changes. 
+
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/1_1.png)
