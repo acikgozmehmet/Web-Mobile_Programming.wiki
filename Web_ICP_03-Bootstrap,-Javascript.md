@@ -107,8 +107,15 @@ Then we have one row which contains the body image.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_2_WS.png)
 
+Then we have another div which contains the "Features" which is in h2.
+
+
+Then we have a row which contains 3 columns. Each of which contains the name of the picture and link. 
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_3_WS.png)
 
+
+Here we have the style.css which is used for extra styling in the web page. Default styling is implemented by bootstrap.
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_4_WS.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_03/Documentation/2_5_WS.png)
