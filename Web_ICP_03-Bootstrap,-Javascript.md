@@ -19,6 +19,7 @@ There are two ways to start using Bootstrap on your own web site.
 * Download Bootstrap from https://getbootstrap.com/ 
 * Include Bootstrap from a CDN
 
+[Detailed info ](https://uxplanet.org/how-the-bootstrap-4-grid-works-a1b04703a3b7)
 # Javascript
 
 * HTML and CSS are used to define the content and layout of web pages 
