@@ -8,6 +8,7 @@ Student Id: **01**
 
 We briefly look into object-oriented JavaScript along with jQuery. We also learn how to access APIs using jQuery
 
+[More info ](https://flaviocopes.com/jquery/)
 
 ## In Class Programming (ICP)
 ### Task 1. Hover Image: 
