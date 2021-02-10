@@ -57,17 +57,22 @@ Here is the css file for styling the page.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_4.png)
 
-We see the main screen of the webpage below
+We see the main screen of the webpage below and type the username
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_5.png)
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_6.png)
+It returns the details on the page.
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_7.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_6.png)
 
 When the active link is clicked, the user's github page is opened in new tab.
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_7.png)
+
+If a non-existing user is entered in the input 
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_8.png)
 
+It returns the message.
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_04/Documentation/2_9.png)
 
