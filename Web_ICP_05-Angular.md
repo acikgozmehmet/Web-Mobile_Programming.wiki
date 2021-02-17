@@ -24,3 +24,38 @@ In this lesson, we are going to discuss the importance of Angular and elements o
 
 The below HTMl code shows the layout and page setup of the ToDo List web application.We see that there are 2 tables, the one where new and in progress tasks are added and the other where completed tasks are added. Various buttons to add remove and complete tasks are also shown
 
+
+
+
+The functions to handle the operations the user does with each task is in the typescript file below. Each new task is added into the list, finished task is pushed to completed list and tasks can be deleted from both the tables at any time.
+
+
+
+Below we see the web application , initial stage
+
+
+4 tasks are added with specified priority, they are in in-progress table
+
+
+
+
+If the tasks are marked done, they are moved to completed table
+
+
+
+
+The tasks can be deleted from both tables.
+
+### Task2 : CountDown timer
+
+The below file shows the typescript file where the functions for countdown timer is written. The countdown timer's logic is that it subtracts the specified date and time from present time and displays the remaining time in terms of days hours minutes and seconds
+
+The HTML layout where the timer is displayed is also shown
+
+
+The timer counts down from September 26th 2020 12:00:00 time which is set. As we can see, for the whole time the timer keeps counting down.
+
+
+
+
+
