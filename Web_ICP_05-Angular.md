@@ -26,10 +26,13 @@ The following HTML code shows the layout of the ToDo List web application. We se
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-3.png)
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-1.png)
+The functions to handle the operations the user does with each task is in the typescript file below. Each new task is added into the list, finished task is pushed to completed list and tasks can be deleted from both the tables at any time.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-2.png)
 
-The functions to handle the operations the user does with each task is in the typescript file below. Each new task is added into the list, finished task is pushed to completed list and tasks can be deleted from both the tables at any time.
+Below we see the web application , initial stage
+
+
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/7.png)
@@ -54,7 +57,6 @@ The functions to handle the operations the user does with each task is in the ty
 
 
 
-Below we see the web application , initial stage
 
 
 4 tasks are added with specified priority, they are in in-progress table
@@ -74,6 +76,9 @@ The tasks can be deleted from both tables.
 The below file shows the typescript file where the functions for countdown timer is written. The countdown timer's logic is that it subtracts the specified date and time from present time and displays the remaining time in terms of days hours minutes and seconds
 
 The HTML layout where the timer is displayed is also shown
+
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-1.png)
 
 
 The timer counts down from September 26th 2020 12:00:00 time which is set. As we can see, for the whole time the timer keeps counting down.
