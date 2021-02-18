@@ -29,6 +29,7 @@ The following HTML code shows the layout of the ToDo List web application. We se
 The functions to handle the operations the user does with each task is in the typescript file below. Each new task is added into the list, finished task is pushed to completed list and tasks can be deleted from both the tables at any time.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-2.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-8.png)
 
 Below we see the web application , initial stage
@@ -40,10 +41,13 @@ Below we see the web application , initial stage
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
 
 
+Tasks are added with specified deadline, they are in in-progress table
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/4.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/6.png)
+
+If the task is marked done, is is striked-through on the screen.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/7.png)
 
@@ -63,12 +67,11 @@ Below we see the web application , initial stage
 
 
 
-4 tasks are added with specified priority, they are in in-progress table
 
 
 
 
-If the tasks are marked done, they are moved to completed table
+
 
 
 
