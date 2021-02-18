@@ -32,9 +32,18 @@ The functions to handle the operations the user does with each task is in the ty
 
 Below we see the web application , initial stage
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/1.png)
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/2.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
+
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/3.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/4.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/6.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/7.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-4.png)
@@ -43,12 +52,9 @@ Below we see the web application , initial stage
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-7.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-8.png)
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/1.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/2.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/3.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/4.png)
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/6.png)
+
+
 
 
 
