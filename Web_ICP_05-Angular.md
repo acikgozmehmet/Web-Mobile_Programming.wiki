@@ -39,7 +39,7 @@ Below we see the web application , initial stage
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
 
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/3.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/4.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/6.png)
@@ -86,6 +86,7 @@ The HTML layout where the timer is displayed is also shown
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-1.png)
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/3.png)
 
 The timer counts down from September 26th 2020 12:00:00 time which is set. As we can see, for the whole time the timer keeps counting down.
 
