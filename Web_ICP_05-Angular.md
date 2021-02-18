@@ -46,6 +46,7 @@ If the task is marked done, is is striked-through on the screen.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
 
+If it is unchecked, it will be available without striked-out on the screen.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/6.png)
 
@@ -55,22 +56,18 @@ The tasks can be deleted from both table.
 
 ### Task2 : CountDown timer
 
-The below file shows the typescript file where the functions for countdown timer is written. The countdown timer's logic is that it subtracts the specified date and time from present time and displays the remaining time in terms of days hours minutes and seconds
+The following  screenshots show the details of countdown timer. The countdown timer's logic is that it subtracts the specified date and time from present time and displays the remaining time in terms of days hours minutes and seconds
 
 The HTML layout where the timer is displayed is also shown
 
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-1.png)
 
+The function of countdown timer is 
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-7.png)
 
+When we click on the "SHow Timer" it shows the count down timer. When you click again, it disappears.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/3.png)
-
-
-
-The timer counts down from September 26th 2020 12:00:00 time which is set. As we can see, for the whole time the timer keeps counting down.
-
-
-
-
 
