@@ -22,12 +22,18 @@ In this lesson, we are going to discuss the importance of Angular and elements o
 
 [Please find the source code in here](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/SourceCode/my-todo-app.zip)
 
-The below HTMl code shows the layout and page setup of the ToDo List web application.We see that there are 2 tables, the one where new and in progress tasks are added and the other where completed tasks are added. Various buttons to add remove and complete tasks are also shown
+The following HTML code shows the layout of the ToDo List web application. We see that there is a form for data entry and  there are 2 tables, each of which is used for the display of either results of entry. The form has 2 input fields and 2 buttons. The button "Add To List" is used for adding to-do list in the table. The second button is used to display the timer.
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-3.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-1.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-2.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-3.png)
+
+The functions to handle the operations the user does with each task is in the typescript file below. Each new task is added into the list, finished task is pushed to completed list and tasks can be deleted from both the tables at any time.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/7.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-4.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-5.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/ws-6.png)
@@ -38,14 +44,13 @@ The below HTMl code shows the layout and page setup of the ToDo List web applica
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/2.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/3.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/4.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/6.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/7.png)
 
 
 
 
-The functions to handle the operations the user does with each task is in the typescript file below. Each new task is added into the list, finished task is pushed to completed list and tasks can be deleted from both the tables at any time.
+
 
 
 
