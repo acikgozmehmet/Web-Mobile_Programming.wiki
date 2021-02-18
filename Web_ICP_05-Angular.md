@@ -42,42 +42,16 @@ Tasks are added with specified deadline, they are in in-progress table
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/4.png)
 
+If the task is marked done, is is striked-through on the screen.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/5.png)
 
-If the task is marked done, is is striked-through on the screen.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/6.png)
 
-
+The tasks can be deleted from both table.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_05/Documentation/7.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The tasks can be deleted from both tables.
 
 ### Task2 : CountDown timer
 
