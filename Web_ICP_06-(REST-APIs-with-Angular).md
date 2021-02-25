@@ -41,6 +41,7 @@ The home page is shown as below.
 When the user registers with the email, user gets a welcome page.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/Documentation/w2.png)
+When the user clicks on the contact button, he gets some more info about the owner.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/Documentation/w3.png)
 
@@ -54,7 +55,7 @@ The search for recipes page is as shown and with search, we see the results.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/Documentation/w7.png)
 
-When the user clicks on the contact button, he gets some more info about the owner.
+When the user clicks on the google map icon, user lands on the google map.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/Documentation/w8.png)
 
