@@ -16,11 +16,11 @@ The source code for the same is here in compressed format. [Please find the sour
 
 ## In Class Programming (ICP)
 
-The following code shows the typescript and HTMl code for searching the recipes and restaurants. The input given is taken as place value and recipe value. The API Foursquare is used to find the restaurant with respect to the location using the URL of the API. The API EDAMAM is used to find the recipes needed using the URL and API key given.
+The following code shows the code for searching the recipes and restaurants. The input are given as place value and recipe value. The API Foursquare is used to find the restaurant with respect to the location using the URL of the API. The API EDAMAM is used to find the recipes using the URL.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/Documentation/3.png)
 
-The response from the website is in the form of a json format and the array which holds the required result is extracted from JSON nested form
+The response from the PAI services are in JSON format and the fields we are interested are extracted from the response.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/Documentation/3_1.png)
 
