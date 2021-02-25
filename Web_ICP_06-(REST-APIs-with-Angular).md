@@ -14,6 +14,9 @@ A sample webpage that will extract data from different APIs and display it to th
 
 The source code for the same is here in compressed format. [Please find the source code in here](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/SourceCode/MashUp.rar)
 
+
+[More info](https://www.freecodecamp.org/news/angular-services-and-dependency-injection-explained/)
+
 ## In Class Programming (ICP)
 
 The following code shows the code for searching the recipes and restaurants. The input are given as place value and recipe value. The API Foursquare is used to find the restaurant with respect to the location using the URL of the API. The API EDAMAM is used to find the recipes using the URL.
