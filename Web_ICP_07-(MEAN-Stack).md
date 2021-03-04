@@ -47,8 +47,8 @@ The following shows the list of books that can be searched.
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/2.png)
 
 #### The edit book functionality
-
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/3.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/4.png)
 ####  The delete book functionality
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/5.png)
