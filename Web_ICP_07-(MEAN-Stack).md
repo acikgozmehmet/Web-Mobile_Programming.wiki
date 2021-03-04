@@ -17,18 +17,31 @@ The source code for the same is here in compressed format. [Please find the sour
 
 [More info](https://www.freecodecamp.org/news/cjn-understanding-mean-stack-through-diagrams/)
 
-Challenge : Implement 2 functionalities in library management system
+## In Class Programming (ICP)
+Implement 2 functionalities in library management system
+
+[The source code: ](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/SourceCode/LibraryManagementSystem.zip)
+
+The following screenshot shows the mongoDB instance running in the terminal, and the mongo Shell initialted. The MongoDB database instance is connected to Angular application using which we add, edit or delete books.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/0.png)
+
+The following page is for the html file which is used to edit the book.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/7.png)
+
+The following file shows the functions for editing book details. Once the book details are edited, the form details are submitted to update book function which updates the data table.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/8.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/9.png)
+
+Find below the relevant pages.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/1.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/2.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/3.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/4.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/5.png)
-
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/6.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/7.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/8.png)
-
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/9.png)
-
 
