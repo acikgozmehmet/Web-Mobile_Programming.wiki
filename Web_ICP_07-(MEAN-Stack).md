@@ -15,8 +15,9 @@ In this ICP, we implement update and delete functionality (user should able to u
 The source code for the same is here in compressed format. [Please find the source code in here](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_06/SourceCode/MashUp.rar)
 
 
-[More info](https://www.freecodecamp.org/news/angular-services-and-dependency-injection-explained/)
+[More info](https://www.freecodecamp.org/news/cjn-understanding-mean-stack-through-diagrams/)
 
+Challenge : Implement 2 functionalities in library management system
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/1.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Web/ICP_07/Documentation/2.png)
