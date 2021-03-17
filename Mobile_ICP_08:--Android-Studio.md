@@ -8,6 +8,8 @@ Student Id: **01**
 
 Android is a mobile platform/OS that uses a modified version of the Linux kernel. It was initially developed by Android Inc., a firm later purchased by Google. It allows developers to write managed code in the Java language, controlling the device via Google-developed Java libraries. Today, we will learn how to create, build, run, and debug an Android Studio program.
 
+[More info ](https://www.android.com/everyone/facts/)
+
 ### ICP Plan
 #### Simple Login: Create a basic login application
 
