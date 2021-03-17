@@ -25,21 +25,35 @@ Find below the "Main activity" which contains the input fields for credentials a
 
 * If the user clicks on the logout button, it redirects to the Login page.
 
+Find below the screenshot for the MainActivity for the application.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/1.png)
 
+Here we see the Login page of the application in which username and password are asked to the user.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/2.png)
+
+When wrong credentials are entered, the number of incorrect entries are seen on the screen.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/3.png)
 
+When wrong credentials are entered 3rd times, the login button is disabled.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/4.png)
+
+When the correct credentials are entered and login button is pressed, we see the next page which is HomePage
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/5.png)
 
+We see the homepage
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/6.png)
+
+When the logout button is clicked, it redirects to the main page.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/7.png)
 
+We see are back to the first page.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/8.png)
 
-v
