@@ -16,12 +16,14 @@ The source code for the same is here in compressed format.
 [Please find the source code in here](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/SourceCode/LoginApp/app/src/main/java/com/example/loginapp/MainActivity.java)
 
 
-Main activity Below we see the login function called on click of login button, it does the following
+Find below the "Main activity" which contains the input fields for credentials and login button, It performs in the following way:
 
-Extracts the username and password the user inputs and checks if they match the values of present user details recorded in the code.
-If the user tries to login with wrong details(or not having an account) after 3 attempts the login button is disabled.
-If the user provides right details, the login button is redirected to the welcome activity page where current date time is printed along with the logged in user's name.
-A sign up function is triggered if user clicks sign up button directing him to signup page.
+* Extracts the username and password the user credentials and checks if they are equal to the hard-coded ones in the code.
+* If the inputs are empty, a message to enter the username or password is seen on the screen.
+* If the user tries to login with wrong credentials, a message with the number of tries is seen on the screen until the 3rd attempt. After the 3rd attempt, the login button is disabled.
+* If the user provides right details, the login button is redirected to the HomePageActivity in which a welcome message and Logout button are seen. 
+
+* If the user clicks on the logout button, it redirects to the Login page.
 
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_08/Documents/1.png)
