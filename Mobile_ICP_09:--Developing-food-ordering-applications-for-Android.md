@@ -23,9 +23,11 @@ Find below a simple pizza ordering application. Once the customer information is
 
 The customer information is collected to  either show or send the summary. We can see the app with the pizza icon on the applications page.
 
+The app has 2 activities which are connected to each other. One of them is the Main Activity which is seen on the right side of the picture. 
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/1.png)
 
-Find below the Summary Activity 
+The other activity is the Summary Activity. Find below the Summary Activity 
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/1_2.png)
 
