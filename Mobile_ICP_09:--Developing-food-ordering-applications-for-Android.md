@@ -11,7 +11,7 @@ This lesson will discuss some Android basics by working on layouts, views, and i
 Basics of Android (Layouts, Views, and Intents)
 
 
-[More info ](https://www.android.com/everyone/facts/)
+[More info ](https://medium.com/androiddevelopers/layouts-attributes-and-you-9e5a4b4fe32c)
 
 
 ***
