@@ -21,7 +21,7 @@ Find below a simple pizza ordering application. Once the customer information is
 
 ### Customer Details
 
-The customer information is collected to  either show or send the summary.
+The customer information is collected to  either show or send the summary. We can see the app with the pizza icon on the applications page.
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/1.png)
 
