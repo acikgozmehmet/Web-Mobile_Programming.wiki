@@ -19,6 +19,9 @@ Basics of Android (Layouts, Views, and Intents)
 Find below a simple pizza ordering application. Once the customer information is provided in the app in addition to the pizza order, the summary is both shown to the user and sent via email. The customer can also select the toppings and a bill is created according to the size of the pizza and selected toppings.
 ***
 
+
+[Please feel free to click the link to see the source code ](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/SourceCode/PizzaOrder/app/src/main/java/com/example/pizzaorder/MainActivity.java)
+
 ### Customer Details
 
 The customer information is collected to  either show or send the summary. We can see the app with the pizza icon on the applications page.
