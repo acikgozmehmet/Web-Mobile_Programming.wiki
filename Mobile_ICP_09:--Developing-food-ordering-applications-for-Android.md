@@ -16,12 +16,16 @@ Basics of Android (Layouts, Views, and Intents)
 
 ***
 # Task : Simple Login: Developing food ordering applications for Android
-Here a simple food ordering application is created, where once the customer is logged in the app, they will be able to provide their details and build their own custom pizza selecting from various toppings, cheeses etc
+Find below a simple pizza ordering application. Once the customer information is provided in the app in addition to the pizza order, the summary is both shown to the user and sent via email. The customer can also select the toppings and a bill is created according to the size of the pizza and selected toppings.
 ***
 
-### User Details
-Once the user logs in as a guest to order pizza, we collect the customer's name, email ID and preference about food delivery and pickup. These details are stored and carried on till the last activity.
+### Customer Details
+
+The customer information is collected to  either show or send the summary.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/1.png)
+
+Find below the Summary Activity 
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/1_2.png)
 
@@ -31,12 +35,18 @@ The customer starts building their own pizza by choosing the toppings, cheeses, 
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/2.png)
 
+When the Summary button is clicked on, a summary about the order is shown to the customer.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/3.png)
+
+### Send email to customer as acknowledgement
+
+We can send the summary to the customer by clicking on "GOTO ORDER"
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/4.png)
 
+We can still send the summary on the Main Activity by clicking on the "ORDER" button.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/4_2.png)
 
-### Send email to customer as acknowledgement
-The customer can opt in if he needs receipt of the pizza to receive an email with order summary and billing details to the provided email.
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_09/Documentation/5.png)
