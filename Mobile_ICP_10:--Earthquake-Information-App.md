@@ -13,7 +13,7 @@ This lesson helps understand some crucial aspects of Android, such as fetching J
 RESTful Services, ListView, Adapter, Recycling, Multi-Threading, and Async Task
 
 
-[More info ]()
+[More info](https://medium.com/hootsuite-engineering/asynchronous-android-programming-the-good-the-bad-and-the-ugly-c48a0b73665f)
 
 
 ***
