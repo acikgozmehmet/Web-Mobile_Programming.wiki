@@ -16,6 +16,8 @@ Accessing the different hardware components of the Android system(location, came
 
 ## Task : Accessing the hardware components of the Android system
 
+[More info ](https://www.freecodecamp.org/news/still-using-java-for-android-development-you-should/)
+
 [Source code](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_11/SourceCode/AndroidHardware)
 
 ### Location Activity
