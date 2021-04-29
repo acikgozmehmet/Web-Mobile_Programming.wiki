@@ -26,3 +26,8 @@ Medical Assistant Application will start with the MainActivity class which conve
 We decided to update the functionality because of emulator's failure to perform the functionality. In the new flow, what we write on the screen will be recognized by the app and it will reply back to the user with the same manner.
 
 
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
+
