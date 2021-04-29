@@ -74,12 +74,22 @@ In this application, many activities are created which uses android hardware com
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/18.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/19.png)
 
-### Task : SQLite
-Functionality
-The below functionality shows the delete feature functionality. 
+### Task : Firebase
+**Functionality**
+Find below the logout and delete functionalities.
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/14.png)
+
+**UI Screens**
+**Sign up and login functionality**
+The below pictures show the signup functionality of a new user who will be provided firebase authentication
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/1.png)
+
+**Save/Update functionality**
+The save/update functionality is shown below. The user's name and phone number is updated.
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/2.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/3.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/4.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/5.png)
@@ -91,4 +101,4 @@ The below functionality shows the delete feature functionality.
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/11.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/12.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/13.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/14.png)
+
