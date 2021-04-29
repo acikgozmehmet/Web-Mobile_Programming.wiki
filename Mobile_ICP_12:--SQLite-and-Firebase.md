@@ -75,7 +75,20 @@ In this application, many activities are created which uses android hardware com
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/19.png)
 
 ### Task : SQLite
+Functionality
+The below functionality shows the delete feature functionality. 
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/1.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/1.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/1.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/2.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/3.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/4.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/5.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/6.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/7.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/8.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/9.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/10.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/11.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/12.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/13.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/14.png)
