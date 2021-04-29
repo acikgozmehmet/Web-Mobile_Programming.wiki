@@ -25,17 +25,24 @@ Medical Assistant Application will start with the MainActivity class which conve
 
 We decided to update the functionality because of emulator's failure to perform the functionality. In the new flow, what we write on the screen will be recognized by the app and it will reply back to the user with the same manner.
 
+The old functionality
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/2.png)
+
+The new functionality
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/1.png)
+
 #### Mobile UI screens
 
-The application starts
+The application starts with a "hello message'
 
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/1.png
-
-'what is your name?'
-When the app asks 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/1.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/2.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/3.png)
+
+
+**'what is your name?' **
+When the app asks this question, the user enters his/her name and the app repeats the user name.
+
+
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/4.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/5.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/6.png)
