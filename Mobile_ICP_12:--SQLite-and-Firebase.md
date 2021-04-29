@@ -52,9 +52,10 @@ Updating an entry
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/9.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/10.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/11.png)
 
 Entering employee information and saving
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/11.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/12.png)
 
 Searching the entries
@@ -64,9 +65,11 @@ Updating the entry
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/14.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/15.png)
 
-Deleting an entry
+Searching entries
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/16.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/17.png)
+
+Deleting an entry
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/18.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/19.png)
