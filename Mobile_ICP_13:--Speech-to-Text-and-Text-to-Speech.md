@@ -25,6 +25,8 @@ Medical Assistant Application will start with the MainActivity class which conve
 
 We decided to update the functionality because of emulator's failure to perform the functionality. In the new flow, what we write on the screen will be recognized by the app and it will reply back to the user with the same manner.
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/9.png)
+
 The old functionality
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/2.png)
 
@@ -38,14 +40,25 @@ The application starts with a "hello message'
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/3.png)
 
 
-**'what is your name?' **
+**what is your name?**
+
 When the app asks this question, the user enters his/her name and the app repeats the user name.
 
-
-
+**I am not feeling well**
+Once the user says this, the speaker asks for symptoms
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/4.png)
+
+**I need medicines**
+Once the user wants medicines, the speaker suggests fever and prescribes medicine.
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/5.png)
+
+**What time is it**
+The speaker reports current time for the user's query
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/6.png)
+
+**Thank you medical assistant**
+The speaker says thank you too
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/7.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/8.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/9.png)
+
