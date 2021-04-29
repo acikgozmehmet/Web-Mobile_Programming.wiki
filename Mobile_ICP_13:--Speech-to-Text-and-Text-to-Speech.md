@@ -25,9 +25,20 @@ Medical Assistant Application will start with the MainActivity class which conve
 
 We decided to update the functionality because of emulator's failure to perform the functionality. In the new flow, what we write on the screen will be recognized by the app and it will reply back to the user with the same manner.
 
+#### Mobile UI screens
 
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_12/Documentation/1.png
+The application starts
+
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/1.png
+
+'what is your name?'
+When the app asks 
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/2.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/3.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/4.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/5.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/6.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/7.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/8.png
+https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/9.png
 
