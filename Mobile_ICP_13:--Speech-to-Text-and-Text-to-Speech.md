@@ -33,12 +33,13 @@ https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/
 
 'what is your name?'
 When the app asks 
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/2.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/3.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/4.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/5.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/6.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/7.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/8.png
-https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/9.png
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/1.png)
 
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/2.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/3.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/4.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/5.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/6.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/7.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/8.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/Documentation/9.png)
