@@ -20,30 +20,57 @@ QLite, Firebase, and CRUD operations in both databases
 
 ## Task : SQLite
 
+**Deleting and Updating Employee** 
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/20.png)
+
+**Deleting and Updating Employer**
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/21.png)
+
 In this application, many activities are created which uses android hardware components
 
-
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/1.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/2.png)
+
+Saving Employer information
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/3.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/4.png)
+
+Searching all the entries.
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/5.png)
+
+Deleting an entry
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/6.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/7.png)
+
+Updating an entry
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/8.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/9.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/10.png)
+
+Entering employee information and saving
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/11.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/12.png)
+
+Searching the entries
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/13.png)
+
+Updating the entry
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/14.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/15.png)
+
+Deleting an entry
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/16.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/17.png)
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/18.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/19.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/20.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/SQLite/21.png)
+
 
 
 
