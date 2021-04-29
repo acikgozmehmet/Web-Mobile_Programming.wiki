@@ -48,17 +48,20 @@ When the app asks this question, the user enters his/her name and the app repeat
 Once the user says this, the speaker asks for symptoms
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/4.png)
 
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/5.png)
+
 **I need medicines**
 Once the user wants medicines, the speaker suggests fever and prescribes medicine.
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/5.png)
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/6.png)
 
 **What time is it**
 The speaker reports current time for the user's query
 
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/6.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/7.png)
 
 **Thank you medical assistant**
 The speaker says thank you too
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/7.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_13/Documentation/8.png)
 
