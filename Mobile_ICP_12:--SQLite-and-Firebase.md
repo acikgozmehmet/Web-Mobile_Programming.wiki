@@ -91,14 +91,24 @@ The save/update functionality is shown below. The user's name and phone number i
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/2.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/3.png)
+
+**The Sign-in functionality**
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/4.png)
+
+**Firebase**
+We can see the user we have created in the database
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/5.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/6.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/7.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/8.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/9.png)
+
+**The Delete funtionality**
+
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/10.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/11.png)
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/12.png)
+
+**The Logout functionality** 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_12/Documentation/Firebase/13.png)
 
