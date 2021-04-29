@@ -15,3 +15,14 @@ Android Hardware: Maps, Camera, Audio, Storage
 Speech to Text and Text to Speech
 
 ### Task : Medical Assistant Application
+
+[More info ]()
+
+[Source code](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/SourceCode/SpeechToText)
+
+#### ICP: 
+Medical Assistant Application will start with the MainActivity class which converts user's speech to text using RecognizerIntent and replies appropriately using TextToSpeech class object. 
+
+We decided to update the functionality because of emulator's failure to perform the functionality. In the new flow, what we write on the screen will be recognized by the app and it will reply back to the user with the same manner.
+
+
