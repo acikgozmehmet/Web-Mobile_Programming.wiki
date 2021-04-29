@@ -16,7 +16,7 @@ Speech to Text and Text to Speech
 
 ### Task : Medical Assistant Application
 
-[More info ]()
+[More info ](https://nordicapis.com/5-best-speech-to-text-apis/)
 
 [Source code](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_13/SourceCode/SpeechToText)
 
