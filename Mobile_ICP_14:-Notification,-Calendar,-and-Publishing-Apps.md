@@ -17,7 +17,7 @@ Notification, Calendar, and creating APK file to publish apps to Google Play Sto
 
 ### Task : Google calender event
 
-[More info ]()
+[More info ](https://medium.com/@mindfiresolutions.usa/biggest-challenges-that-developers-face-in-android-platform-6c75ebb88519)
 
 [Source code](https://github.com/acikgozmehmet/Web-Mobile_Programming/tree/main/Mobile/ICP_14/SourceCode/InsertCalendarEvent)
 
