@@ -32,13 +32,13 @@ The code below shows the main activity where the UI page shows the calendar view
 ### UI screens
 The  screen below shows the calendar event and the current date
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_14/Documentation/3.png)
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_14/Documentation/4.png)
-
 
 When selected another date, the title and the date change.
-![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_14/Documentation/5.png)
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_14/Documentation/4.png)
 
 When clicked on the create event button, event details are populated in the calendar.
+
+![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_14/Documentation/5.png)
 
 ![](https://github.com/acikgozmehmet/Web-Mobile_Programming/blob/main/Mobile/ICP_14/Documentation/6.png)
 
